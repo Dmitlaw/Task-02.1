@@ -1,19 +1,18 @@
 #include <iostream>
 
 enum class seasons {
-    Ноль,
-    Январь,
-    Февраль,
-    Март,
-    Апрель,
-    Май,
-    Июнь,
-    Июль,
-    Август,
-    Сентябрь,
-    Октябрь,
-    Ноябрь,
-    Декабрь
+    January = 1,
+    February,
+    March,
+    April,
+    May,
+    June,
+    July,
+    August,
+    September,
+    October,
+    November,
+    December
 };
 
 int main() {
@@ -22,29 +21,29 @@ int main() {
     int season_number;
     seasons s;
 
-    while (season_number != 0) {
+    while (true) {
 
         std::cout << "Введите номер месяца: ";
         std::cin >> season_number;
+        if (season_number == 0) { break; }
         s = static_cast<seasons>(season_number);
 
         switch (s) {
-            case seasons::Январь: std::cout << "Январь" << std::endl; break;
-            case seasons::Февраль: std::cout << "Февраль" << std::endl; break;
-            case seasons::Март: std::cout << "Март" << std::endl; break;
-            case seasons::Апрель: std::cout << "Апрель" << std::endl; break;
-            case seasons::Май: std::cout << "Май" << std::endl; break;
-            case seasons::Июнь: std::cout << "Июнь" << std::endl; break;
-            case seasons::Июль: std::cout << "Июль" << std::endl; break;
-            case seasons::Август: std::cout << "Август" << std::endl; break;
-            case seasons::Сентябрь: std::cout << "Сентябрь" << std::endl; break;
-            case seasons::Октябрь: std::cout << "Октябрь" << std::endl; break;
-            case seasons::Ноябрь: std::cout << "Ноябрь" << std::endl; break;
-            case seasons::Декабрь: std::cout << "Декабрь" << std::endl; break;
+            case seasons::January: std::cout << "January" << std::endl; break;
+            case seasons::February: std::cout << "February" << std::endl; break;
+            case seasons::March: std::cout << "March" << std::endl; break;
+            case seasons::April: std::cout << "April" << std::endl; break;
+            case seasons::May: std::cout << "May" << std::endl; break;
+            case seasons::June: std::cout << "June" << std::endl; break;
+            case seasons::July: std::cout << "July" << std::endl; break;
+            case seasons::August: std::cout << "August" << std::endl; break;
+            case seasons::September: std::cout << "September" << std::endl; break;
+            case seasons::October: std::cout << "October" << std::endl; break;
+            case seasons::November: std::cout << "November" << std::endl; break;
+            case seasons::December: std::cout << "December" << std::endl; break;
             default: std::cout << "Неправильный номер!" << std::endl; break;
         }
     }
 
     std::cout << "До свидания" << std::endl;
 }
-
